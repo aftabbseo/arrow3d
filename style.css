@@ -35,3 +35,34 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 .hero h1 { font-size: 40px; color: var(--accent); }
 .hero p { color: var(--muted); font-size: 19px; max-width: 520px; margin: 12px auto 28px; }
 .button { display: inline-block; background: #3cc23c; color: #fff; font-weight: 800; padding: 14px 28px; border-radius: 14px; text-decoration: none; }
+
+/* ---- home page (2026-12-05): the game's font, screenshots, feature cards ---- */
+@font-face { font-family: "Lilita One"; src: url("fonts/LilitaOne-Regular.ttf") format("truetype"); font-display: swap; }
+main.wide { max-width: 1040px; }
+h1, h2, h3, header.site a.brand, .facts li { font-family: "Lilita One", system-ui, sans-serif; font-weight: 400; letter-spacing: 0.3px; }
+header.site a.brand { display: inline-flex; align-items: center; gap: 10px; }
+header.site a.brand img { border-radius: 7px; }
+header.site nav a:first-child { margin-left: 0; }
+section { scroll-margin-top: 16px; }
+h3 { font-size: 19px; margin: 20px 0 4px; }
+.hero { background: radial-gradient(ellipse at 50% 30%, rgba(124, 196, 255, 0.22), transparent 62%); border-radius: 28px; }
+.hero .app-icon { border-radius: 28px; box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45), 0 0 0 3px rgba(255, 255, 255, 0.85); }
+.hero h1 { margin-top: 18px; font-size: 46px; }
+.badge img { width: 220px; height: auto; display: block; margin: 0 auto; }
+.facts { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.facts li { margin: 0; padding: 4px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--text); font-size: 15px; }
+.shots { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 14px; }
+.shots figure { margin: 0; flex: 0 0 200px; scroll-snap-align: start; }
+.shots img { width: 100%; height: auto; display: block; border-radius: 18px; border: 1px solid var(--line); box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35); }
+.shots figcaption { text-align: center; color: var(--muted); font-size: 14px; margin-top: 8px; }
+@media (min-width: 1000px) { .shots { overflow: visible; display: grid; grid-template-columns: repeat(6, 1fr); } .shots figure { flex: none; } }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
+.card h3 { margin: 0 0 6px; color: var(--accent); }
+.card p { margin: 0; color: var(--muted); font-size: 15.5px; }
+.card strong { color: var(--text); }
+.steps { padding-left: 22px; }
+.steps li { margin: 8px 0; }
+.hero.end { margin-top: 40px; padding: 28px 0; }
+.hero.end h2 { margin: 0 0 14px; }
+footer .legal { font-size: 12px; opacity: 0.8; }
