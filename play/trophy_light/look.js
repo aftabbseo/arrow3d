@@ -1,0 +1,1 @@
+var LOOK={"dark":false,"title":"Level 227","arrows":[[0.15,0.21,0.33],[0.1,0.42,0.46],[0.42,0.22,0.44],[0.68,0.3,0.15],[0.22,0.4,0.26]],"block":[1,1,1],"edge":[0.42,0.48,0.6],"top":"#ffe080","bottom":"#b86b1a","more":"Hundreds of 3D puzzles and a new Daily Challenge every day.","store":"https://play.google.com/store/apps/details?id=com.pixelwinlabs.arrow3d"};

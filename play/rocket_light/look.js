@@ -1,0 +1,1 @@
+var LOOK={"dark":false,"title":"Level 208","arrows":[[0.86,0.22,0.55],[0.55,0.28,0.82],[0.1,0.58,0.62],[0.92,0.38,0.3],[0.24,0.44,0.88]],"block":[0.86,0.94,1],"edge":[0.4,0.62,0.85],"top":"#73f2d9","bottom":"#3340a6","more":"Hundreds of 3D puzzles and a new Daily Challenge every day.","store":"https://play.google.com/store/apps/details?id=com.pixelwinlabs.arrow3d"};

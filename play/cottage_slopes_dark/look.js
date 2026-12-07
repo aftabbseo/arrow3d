@@ -1,0 +1,1 @@
+var LOOK={"dark":true,"title":"Level 205","arrows":[[1,0.45,0.78],[0.78,0.55,1],[0.35,1,0.9],[1,0.62,0.5],[0.5,0.7,1]],"block":[0.07,0.07,0.09],"edge":[0.36,0.4,0.54],"top":"#0d4040","bottom":"#05051a","more":"Hundreds of 3D puzzles and a new Daily Challenge every day.","store":"https://play.google.com/store/apps/details?id=com.pixelwinlabs.arrow3d"};

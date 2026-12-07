@@ -1,0 +1,1 @@
+var LOOK={"dark":false,"title":"Level 825","arrows":[[0.8,0.22,0.18],[0.88,0.48,0.08],[0.7,0.18,0.45],[0.75,0.58,0.05],[0.5,0.16,0.3]],"block":[1,0.94,0.82],"edge":[0.72,0.58,0.36],"top":"#ffb873","bottom":"#c74273","more":"Hundreds of 3D puzzles and a new Daily Challenge every day.","store":"https://play.google.com/store/apps/details?id=com.pixelwinlabs.arrow3d"};

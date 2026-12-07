@@ -66,3 +66,17 @@ h3 { font-size: 19px; margin: 20px 0 4px; }
 .hero.end { margin-top: 40px; padding: 28px 0; }
 .hero.end h2 { margin: 0 0 14px; }
 footer .legal { font-size: 12px; opacity: 0.8; }
+
+/* ---- play in your browser (2026-12-07): the HTML5 levels ---- */
+.hero p.try { margin: 12px 0 0; font-size: 16px; }
+.hero p.try a { color: var(--link); }
+p.lead { color: var(--muted); margin: 0 0 16px; max-width: 680px; }
+.demos { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px; }
+.demo { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; text-decoration: none; color: var(--text); transition: transform .15s, border-color .15s; }
+.demo:hover, .demo:focus-visible { transform: translateY(-3px); border-color: var(--accent); }
+.demo img { width: 100%; height: auto; display: block; }
+.demo .name { display: block; font-family: "Lilita One", system-ui, sans-serif; font-size: 18px; padding: 8px 12px 2px; }
+.demo .tags { display: flex; flex-wrap: wrap; gap: 4px; padding: 0 12px 12px; }
+.demo .tags span { font-size: 12px; color: var(--muted); background: rgba(255, 255, 255, 0.07); border-radius: 999px; padding: 1px 8px; }
+.demo .tags span.slope { color: #1b1036; background: var(--accent); }
+@media (min-width: 900px) { .demos { grid-template-columns: repeat(7, 1fr); } }

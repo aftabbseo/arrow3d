@@ -1,0 +1,1 @@
+var LOOK={"dark":true,"title":"Level 220","arrows":[[0,0.95,1],[1,0.22,0.86],[0.55,1,0.18],[1,0.92,0.12],[1,0.5,0.1]],"block":[0.07,0.07,0.09],"edge":[0.36,0.4,0.54],"top":"#21243d","bottom":"#05050d","more":"Hundreds of 3D puzzles and a new Daily Challenge every day.","store":"https://play.google.com/store/apps/details?id=com.pixelwinlabs.arrow3d"};

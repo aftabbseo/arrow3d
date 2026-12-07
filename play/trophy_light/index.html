@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Arrow 3D Escape Puzzle</title>
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="top">
+  <div class="pill" id="title">Level</div>
+  <div id="hearts"></div>
+  <div class="pill small" id="count">Arrows</div>
+</div>
+<div id="praise"></div>
+<div id="hand"><div class="ring"></div><img class="finger" src="img/hand.svg" width="62" height="72" alt=""></div>
+<div id="foot">
+  <div id="tip">Tap an arrow to send it flying</div>
+  <button class="cta" id="install" type="button">Install</button>
+</div>
+<div id="end">
+  <div class="card">
+    <img src="img/icon.png" width="96" height="96" alt="">
+    <div id="endTitle">Great start!</div>
+    <div id="endText"></div>
+    <button class="cta big" id="endInstall" type="button">Install</button>
+    <button class="plain" id="again" type="button">Keep playing</button>
+  </div>
+</div>
+<script src="look.js"></script>
+<script src="level.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

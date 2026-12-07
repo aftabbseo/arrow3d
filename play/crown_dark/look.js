@@ -1,0 +1,1 @@
+var LOOK={"dark":true,"title":"Level 237","arrows":[[1,0.84,0.3],[0.8,0.5,1],[0.55,0.65,1],[1,0.4,0.55],[1,0.95,0.6]],"block":[0.04,0.08,0.16],"edge":[0.35,0.6,0.9],"top":"#2b1a4d","bottom":"#080312","more":"Hundreds of 3D puzzles and a new Daily Challenge every day.","store":"https://play.google.com/store/apps/details?id=com.pixelwinlabs.arrow3d"};
